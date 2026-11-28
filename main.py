@@ -22,6 +22,5 @@ def main():
     print("Минимум:", find_min(numbers))
     print("Максимум:", find_max(numbers))
 
-
 if __name__ == "__main__":
     main()
